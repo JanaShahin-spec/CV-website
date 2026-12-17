@@ -60,7 +60,7 @@ nav b{background:var(--grad);-webkit-background-clip:text;background-clip:text;c
 <p>I'm a Computer Engineering student who enjoys turning ideas into working hardware, from a self-driving robot car to small battery-powered IoT devices. I love learning by building, and I bring the same care to my coursework, my projects and the teams I work with.</p>
 <div class="btns"><a class="btn" href="#projects">See my projects</a><a class="btn o" href="#certificates">View certificates</a><a class="btn o" href="https://github.com/JanaShahin-spec">GitHub</a></div>
 </div>
-<div class="portrait"><img src="images/photo.jpg" alt="Jana Shahin"></div>
+<div class="portrait"><img src="photo.jpg" alt="Jana Shahin"></div>
 </div></header>
 
 <style>
@@ -174,7 +174,7 @@ ul{margin:8px 0 0;padding-left:20px}li{margin-bottom:4px}
 <p class="sub">A few projects I've designed, built and programmed independently. Select a photo to view it in full size.</p>
 <div class="projs">
 <article class="proj">
-<div class="shots"><button class="ph" data-g="car" data-i="0" aria-label="Open photo: robot car from the side"><img src="images/car-side.jpg" alt="Robot car from the side"></button><button class="ph" data-g="car" data-i="1" aria-label="Open photo: robot car from the front"><img src="images/car-front.jpg" alt="Robot car from the front, showing the ultrasonic sensor and camera"></button><button class="ph" data-g="car" data-i="2" aria-label="Open photo: robot car from above"><img src="images/car-top.jpg" alt="Robot car from above, showing the control board and wiring"></button></div>
+<div class="shots"><button class="ph" data-g="car" data-i="0" aria-label="Open photo: robot car from the side"><img src="car-side.jpg" alt="Robot car from the side"></button><button class="ph" data-g="car" data-i="1" aria-label="Open photo: robot car from the front"><img src="car-front.jpg" alt="Robot car from the front, showing the ultrasonic sensor and camera"></button><button class="ph" data-g="car" data-i="2" aria-label="Open photo: robot car from above"><img src="car-top.jpg" alt="Robot car from above, showing the control board and wiring"></button></div>
 <div class="in">
 <div class="top"><h3>Autonomous Robot Car</h3><span class="when">2026</span></div>
 <p style="margin:10px 0 0">A four-wheel robot car that I assembled, wired and programmed in C++ on an Arduino UNO R3. It controls DC gear motors through a motor driver board and can switch between four driving modes.</p>
@@ -236,8 +236,8 @@ ul{margin:8px 0 0;padding-left:20px}li{margin-bottom:4px}
 <h2>Honors and awards</h2>
 <p class="sub">I'm grateful for the recognition I've received for my academic work, both in high school and at AUS. Select a photo to view it in full size.</p>
 <div class="moments">
-<button class="ph mom" data-g="hon" data-i="0" aria-label="Open photo: Chancellor's List award ceremony"><img src="images/chancellor-ceremony.jpg" alt="Jana receiving her Chancellor's List award on stage at AUS"><span>Receiving the Chancellor's List award at AUS</span></button>
-<button class="ph mom" data-g="hon" data-i="1" aria-label="Open photo: Alpha Lambda Delta induction"><img src="images/ald-ceremony.jpg" alt="Jana holding her Alpha Lambda Delta certificate at the induction ceremony"><span>Alpha Lambda Delta induction, September 2026</span></button>
+<button class="ph mom" data-g="hon" data-i="0" aria-label="Open photo: Chancellor's List award ceremony"><img src="chancellor-ceremony.jpg" alt="Jana receiving her Chancellor's List award on stage at AUS"><span>Receiving the Chancellor's List award at AUS</span></button>
+<button class="ph mom" data-g="hon" data-i="1" aria-label="Open photo: Alpha Lambda Delta induction"><img src="ald-ceremony.jpg" alt="Jana holding her Alpha Lambda Delta certificate at the induction ceremony"><span>Alpha Lambda Delta induction, September 2026</span></button>
 </div>
 <div class="hon">
 <div><p style="margin:0"><b>Dean's List</b><span>American University of Sharjah</span></p><i>Fall 2025, Spring 2026, Fall 2026</i></div>
@@ -296,12 +296,12 @@ footer{background:transparent;color:#8e939a;font-size:14px;padding:0 0 32px}
 <script>
 {
 const certs=[
-{src:'images/ald.jpg',t:'Alpha Lambda Delta induction',d:'Honor Society for First-Year Academic Success · Sep 2026'},
-{src:'images/fye.jpg',t:'First Year Experience Pathway',d:'AUS Academic Support Center · Spring 2026'},
-{src:'images/inspire.jpg',t:"INSPIRE '26 volunteer",d:'IEEE Solid-State Circuits Society, AUS · Sep 2026'},
-{src:'images/arduino.jpg',t:'Arduino-101 Workshop',d:'IoT Club, AUS · Apr 2026'}
+{src:'ald.jpg',t:'Alpha Lambda Delta induction',d:'Honor Society for First-Year Academic Success · Sep 2026'},
+{src:'fye.jpg',t:'First Year Experience Pathway',d:'AUS Academic Support Center · Spring 2026'},
+{src:'inspire.jpg',t:"INSPIRE '26 volunteer",d:'IEEE Solid-State Circuits Society, AUS · Sep 2026'},
+{src:'arduino.jpg',t:'Arduino-101 Workshop',d:'IoT Club, AUS · Apr 2026'}
 ];
-const groups={cert:certs,car:[{src:'images/car-side.jpg',t:'Autonomous Robot Car',d:'Side view'},{src:'images/car-front.jpg',t:'Autonomous Robot Car',d:'Front: ultrasonic sensor on its servo, with camera module'},{src:'images/car-top.jpg',t:'Autonomous Robot Car',d:'Top: control board, wiring and battery pack'}],hon:[{src:'images/chancellor-ceremony.jpg',t:"Chancellor's List award",d:'American University of Sharjah'},{src:'images/ald-ceremony.jpg',t:'Alpha Lambda Delta induction',d:'September 2026'}]};
+const groups={cert:certs,car:[{src:'car-side.jpg',t:'Autonomous Robot Car',d:'Side view'},{src:'car-front.jpg',t:'Autonomous Robot Car',d:'Front: ultrasonic sensor on its servo, with camera module'},{src:'car-top.jpg',t:'Autonomous Robot Car',d:'Top: control board, wiring and battery pack'}],hon:[{src:'chancellor-ceremony.jpg',t:"Chancellor's List award",d:'American University of Sharjah'},{src:'ald-ceremony.jpg',t:'Alpha Lambda Delta induction',d:'September 2026'}]};
 let list=certs;
 const box=document.getElementById('certs'),dlg=document.getElementById('dlg'),img=document.getElementById('dimg'),cap=document.getElementById('dcap');
 box.innerHTML=certs.map((c,i)=>`<button class="cert" data-g="cert" data-i="${i}" aria-label="Open certificate: ${c.t}"><img src="${c.src}" alt="${c.t} certificate" loading="lazy"><div><b>${c.t}</b><span>${c.d}</span></div></button>`).join('');
